@@ -50,4 +50,4 @@ ________________________________________
 ________________________________________
 6. How to Cite
 If you use this audit engine or reference the UMFV framework in your research, please cite:
-Dinh, Tu (2026). Unified Multi-Field Vacuum Model (UMFV): Quantitative Audit & Reverse Cosmological Interpolation Engine (v1.0.0). Accompanying software for The Symphony of Energy Waves and the Quantum Vacuum. Zenodo. (DOI: Pending)
+Dinh, Tu (2026). Unified Multi-Field Vacuum Model (UMFV): Quantitative Audit & Reverse Cosmological Interpolation Engine (v1.0.0). Accompanying software for The Symphony of Energy Waves and the Quantum Vacuum. Zenodo. https://doi.org/10.5281/zenodo.25319789
