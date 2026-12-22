@@ -29,7 +29,7 @@ o	Quasi-Static Galactic Limit (X < 0): Reduces to the modified Poisson equation 
 o	Python 3.8 or higher
 o	numpy library (install via: pip install numpy)
 •	Run Audit Locally:
-git clone https://github.com/tudinhmekong23-sys/umfv-cosmology-auditcd umfv-cosmology-audit
+git clone https://github.com/tudinhmekong23-sys/umfv-cosmology-audit
 cd umfv-cosmology-audit
 python umfv_audit.py
 •	Run in the Cloud (Zero Setup):
@@ -47,7 +47,7 @@ Executing umfv_audit.py (v2.0.0) automatically reproduces the following multi-em
 ## 5. Four Falsifiable Predictions for Next-Generation Observatories
 1.	Primordial Gravitational Waves: Tensor-to-scalar ratio r within [0.003, 0.005] accompanied by mild CMB power suppression at low multipoles (ℓ < 30), testable by the LiteBIRD satellite and Simons Observatory (SO).
 2.	Dynamical Vacuum Relaxation & Weak-Lensing RAR: Confirmation of the evolutionary slope w_a = −0.35 ± 0.25 and persistence of the asymptotic RAR slope down to baryonic accelerations gbar ~ 10⁻¹³ m/s² in full 5-year datasets from DESI, ESA's Euclid space telescope, and the Vera C. Rubin Observatory (LSST).
-3.	Deep QCD Spin Entanglement at the EIC: Persistence of spin polarization correlation P_ (Λ–anti-Λ) ≥ 0.18 at low transverse momentum (p_T < 1 GeV/c) at Brookhaven's Electron–Ion Collider (EIC), extending the February 2026 STAR/RHIC vacuum spin-entanglement discovery.
+3.	Deep QCD Spin Entanglement at the EIC: Persistence of spin polarization correlation P_(Λ–anti-Λ) ≥ 0.18 at low transverse momentum (p_T < 1 GeV/c) at Brookhaven's Electron–Ion Collider (EIC), extending the February 2026 STAR/RHIC vacuum spin-entanglement discovery.
 4.	Null Direct-Detection Scattering Cross-Section: Underground direct-detection dark matter experiments (such as LZ, XENONnT, and PandaX) will continue to observe zero nuclear-recoil signals above the neutrino floor, as Ω_VP,0 arises from collective quantum vacuum stress–energy rather than weakly interacting exotic particles.
 ## 6. Scientific Citation
 If you use this audit engine or cite the UMFV framework in your research, please cite:
