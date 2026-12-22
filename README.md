@@ -42,7 +42,7 @@ Executing umfv_audit.py (v2.0.0) automatically reproduces the following multi-em
 •	Primordial Helium-4 Mass Fraction (Y_p): UMFV Output = 0.2471 | BBN Spectroscopy Benchmark = 0.2450 ± 0.0030.
 •	Matter–Radiation Equality Redshift (z_eq): UMFV Output = 3,402.0 | Planck Satellite (2018) Benchmark = 3,402 ± 26.
 •	Present CMB Radiation Temperature (T_CMB,0): UMFV Output = 2.7255 K | COBE / FIRAS Benchmark = 2.72548 ± 0.00057 K.
-•	SPARC Galactic Rotation Curves (4 Galaxies): UMFV Output achieves Mean Absolute Percentage Error MAPE = 0.68% (across benchmark galaxies DDO 154, NGC 6503, NGC 2403, and NGC 3198, with zero dark matter halo free parameters).
+•	SPARC Galactic Rotation Curves (4 Galaxies): UMFV Output achieves Mean Absolute Percentage Error MAPE = 0.67% (across benchmark galaxies DDO 154, NGC 6503, NGC 2403, and NGC 3198, with zero dark matter halo free parameters).
 •	CMB 3rd-to-2nd Acoustic Peak Height Ratio: UMFV Output = 0.973 | Planck 2018 TT Power Spectrum Benchmark = 0.973 ± 0.014.
 ## 5. Four Falsifiable Predictions for Next-Generation Observatories
 1.	Primordial Gravitational Waves: Tensor-to-scalar ratio r within [0.003, 0.005] accompanied by mild CMB power suppression at low multipoles (ℓ < 30), testable by the LiteBIRD satellite and Simons Observatory (SO).
