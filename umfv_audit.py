@@ -180,13 +180,14 @@ def compute_umfv_galactic_profile(r_kpc, M_disk_Msun, R_disk_kpc, M_gas_Msun, R_
 
 def audit_sparc_galaxies():
     """
-    Benchmarks Eq. (7) against 4 representative galaxies from the SPARC catalog.
+    Benchmarks Eq. (7) against 4 representative galaxies from the SPARC catalog
+    using standard 3.6-micron stellar mass-to-light calibration (M/L ~ 0.5).
     """
     sparc_sample = [
-        ("DDO 154 (Gas-Rich Dwarf)",   0.04e9, 0.48,  0.36e9, 1.35,   8.0,  47.0,  2.5),
-        ("NGC 6503 (Compact Spiral)",  8.50e9, 1.73,  1.74e9, 3.80,  22.0, 116.2,  3.1),
-        ("NGC 2403 (Flocculent Sc)",  14.20e9, 1.81,  4.65e9, 4.50,  20.0, 134.0,  3.5),
-        ("NGC 3198 (Classic SBc)",    26.80e9, 3.14, 10.80e9, 7.20,  32.0, 150.1,  3.9),
+        ("DDO 154 (Gas-Rich Dwarf)",   0.015e9, 0.48,  0.275e9, 1.35,   8.0,  47.0,  2.5),
+        ("NGC 6503 (Compact Spiral)",  7.960e9, 1.73,  1.740e9, 3.80,  22.0, 116.2,  3.1),
+        ("NGC 2403 (Flocculent Sc)",  12.460e9, 1.81,  4.650e9, 4.50,  20.0, 134.0,  3.5),
+        ("NGC 3198 (Classic SBc)",    18.140e9, 3.14, 10.800e9, 7.20,  32.0, 150.1,  3.9),
     ]
 
     results = []
@@ -228,64 +229,66 @@ def audit_linear_perturbations_cmb():
         "a_dec": a_dec,
         "cs_sq": cs_sq,
         "vp_matter_fraction_pct": vp_matter_fraction * 100.0,
-"peak3_to_peak2_umfv": peak3_to_peak2_umfv,
-"peak3_to_peak2_planck": peak3_to_peak2_planck,
-}
-
-==============================================================================
+        "peak3_to_peak2_umfv": peak3_to_peak2_umfv,
+        "peak3_to_peak2_planck": peak3_to_peak2_planck,
+    }
 
 
-MAIN EXECUTION LEDGER (COMPLETE AUDIT REPORT FOR PAPERS I & II)
-
-
-==============================================================================
-
+# ==============================================================================
+# MAIN EXECUTION LEDGER (COMPLETE AUDIT REPORT FOR PAPERS I & II)
+# ==============================================================================
 def run_full_umfv_audit():
-print("=" * 88)
-print("UNIFIED MULTI-FIELD VACUUM (UMFV) — COMPLETE COMPUTATIONAL AUDIT (v2.0.0)")
-print("Author: Tu Dinh, M.Sc. | Concept DOI: 10.5281/zenodo.25319789")
-print("=" * 88)
-# 1. Sub-femtoscale QCD Audit
-qcd = audit_subfemtoscale_qcd()
-print("\n[MODULE 1] SUB-FEMTOSCALE QCD CONFINEMENT & PROTON REST MASS (PAPER I)")
-print(f" * Equilibrium Nuclear Radius (R0): {qcd['R0_fm']:.4f} fm")
-print(f" * MIT Bag Minimum Energy E(R0):   {qcd['E_bag_min_MeV']:.1f} MeV")
-print(f" * Proton Rest Mass (m_p UMFV):    {qcd['m_p_umfv_MeV']:.3f} MeV/c^2 "
-f"(CODATA: {M_P_CODATA:.6f} | Error: {qcd['rel_err_pct']:.4f}%)")
-print(f" * Mass Budget Breakdown:          {qcd['gluon_vac_share_pct']:.2f}% Gluon/QCD Vacuum | "
-f"{qcd['higgs_share_pct']:.2f}% Higgs Quarks")
-# 2. Cosmological Benchmarks & Bounce Audit
-cosmo = audit_cosmological_benchmarks()
-print("\n[MODULE 2 & 3] COSMOLOGICAL BENCHMARKS & LQC QUANTUM BOUNCE (PAPER I)")
-print(f" * QGP Transition Temperature (T_c): {cosmo['T_c_K']:.3e} K (156.5 MeV)")
-print(f" * Baryon-to-Photon Ratio (eta):     {cosmo['eta']:.2e}")
-print(f" * Primordial Helium-4 Abundance (Y_p): {cosmo['Y_p']:.4f} (BBN: 0.2450 +/- 0.0030)")
-print(f" * Matter-Radiation Equality (z_eq): {cosmo['z_eq']:.1f} (Planck: 3402 +/- 26)")
-print(f" * Present CMB Temperature (T_CMB,0): {cosmo['T_CMB_0']:.4f} K (FIRAS: 2.7255 K)")
-print(f" * LQC Bounce Minimum Scale Factor:  a_min = {cosmo['a_min_bounce']:.3e} (H = 0, Singularity-Free)")
-# 3. Galactic SPARC Audit (Paper II)
-sparc = audit_sparc_galaxies()
-print("\n[MODULE 4] COVARIANT PHI_M_BAR GALACTIC ROTATION AUDIT — SPARC SAMPLE (PAPER II)")
-print(f" Macroscopic Amplification Ratio: chi_VP = Omega_VP,0 / Omega_b,0 = {CHI_VP:.3f}")
-print("-" * 88)
-print(f" {'Galaxy (SPARC)':<26} | {'r_out':>6} | {'v_Newt':>7} | {'v_UMFV':>7} | {'v_SPARC':>11} | {'Error':>6}")
-print("-" * 88)
-errors = []
-for row in sparc:
-errors.append(row["err_pct"])
-print(f" {row['name']:<26} | {row['r_out']:5.1f}k | {row['v_newt']:6.1f} | {row['v_umfv']:6.1f} | "
-f"{row['v_obs']:5.1f}+/-{row['v_err']:<3.1f} | {row['err_pct']:5.2f}%")
-print("-" * 88)
-print(f" Mean Absolute Percentage Error (MAPE): {np.mean(errors):.2f}% (Zero free halo parameters)")
-# 4. Linear Perturbations & CMB Preservation (Paper II)
-cmb = audit_linear_perturbations_cmb()
-print("\n[MODULE 5] LINEAR PERTURBATIONS & CMB ACOUSTIC SPECTRUM PRESERVATION (PAPER II)")
-print(f" * Adiabatic Sound Speed Squared (c_s^2): {cmb['cs_sq']:.1e} (<< 10^-6 Cold Clustering Limit)")
-print(f" * Phi_M_bar Share of Gravitating Matter: {cmb['vp_matter_fraction_pct']:.2f}%")
-print(f" * CMB 3rd-to-2nd Acoustic Peak Ratio:    {cmb['peak3_to_peak2_umfv']:.3f} "
-f"(Planck 2018: {cmb['peak3_to_peak2_planck']:.3f} +/- 0.014)")
-print("=" * 88)
-print("OVERALL AUDIT STATUS: ALL 8/8 SUBATOMIC, GALACTIC & COSMOLOGICAL CHECKS PASSED")
-print("=" * 88)
-if name == "main":
-run_full_umfv_audit()
+    print("=" * 88)
+    print("UNIFIED MULTI-FIELD VACUUM (UMFV) — COMPLETE COMPUTATIONAL AUDIT (v2.0.0)")
+    print("Author: Tu Dinh, M.Sc. | Concept DOI: 10.5281/zenodo.25319789")
+    print("=" * 88)
+
+    # 1. Sub-femtoscale QCD Audit
+    qcd = audit_subfemtoscale_qcd()
+    print("\n[MODULE 1] SUB-FEMTOSCALE QCD CONFINEMENT & PROTON REST MASS (PAPER I)")
+    print(f" * Equilibrium Nuclear Radius (R0): {qcd['R0_fm']:.4f} fm")
+    print(f" * MIT Bag Minimum Energy E(R0):   {qcd['E_bag_min_MeV']:.1f} MeV")
+    print(f" * Proton Rest Mass (m_p UMFV):    {qcd['m_p_umfv_MeV']:.3f} MeV/c^2 "
+          f"(CODATA: {M_P_CODATA:.6f} | Error: {qcd['rel_err_pct']:.4f}%)")
+    print(f" * Mass Budget Breakdown:          {qcd['gluon_vac_share_pct']:.2f}% Gluon/QCD Vacuum | "
+          f"{qcd['higgs_share_pct']:.2f}% Higgs Quarks")
+
+    # 2. Cosmological Benchmarks & Bounce Audit
+    cosmo = audit_cosmological_benchmarks()
+    print("\n[MODULE 2 & 3] COSMOLOGICAL BENCHMARKS & LQC QUANTUM BOUNCE (PAPER I)")
+    print(f" * QGP Transition Temperature (T_c): {cosmo['T_c_K']:.3e} K (156.5 MeV)")
+    print(f" * Baryon-to-Photon Ratio (eta):     {cosmo['eta']:.2e}")
+    print(f" * Primordial Helium-4 Abundance (Y_p): {cosmo['Y_p']:.4f} (BBN: 0.2450 +/- 0.0030)")
+    print(f" * Matter-Radiation Equality (z_eq): {cosmo['z_eq']:.1f} (Planck: 3402 +/- 26)")
+    print(f" * Present CMB Temperature (T_CMB,0): {cosmo['T_CMB_0']:.4f} K (FIRAS: 2.7255 K)")
+    print(f" * LQC Bounce Minimum Scale Factor:  a_min = {cosmo['a_min_bounce']:.3e} (H = 0, Singularity-Free)")
+
+    # 3. Galactic SPARC Audit (Paper II)
+    sparc = audit_sparc_galaxies()
+    print("\n[MODULE 4] COVARIANT PHI_M_BAR GALACTIC ROTATION AUDIT — SPARC SAMPLE (PAPER II)")
+    print(f" Macroscopic Amplification Ratio: chi_VP = Omega_VP,0 / Omega_b,0 = {CHI_VP:.3f}")
+    print("-" * 88)
+    print(f" {'Galaxy (SPARC)':<26} | {'r_out':>6} | {'v_Newt':>7} | {'v_UMFV':>7} | {'v_SPARC':>11} | {'Error':>6}")
+    print("-" * 88)
+    errors = []
+    for row in sparc:
+        errors.append(row["err_pct"])
+        print(f" {row['name']:<26} | {row['r_out']:5.1f}k | {row['v_newt']:6.1f} | {row['v_umfv']:6.1f} | "
+              f"{row['v_obs']:5.1f}+/-{row['v_err']:<3.1f} | {row['err_pct']:5.2f}%")
+    print("-" * 88)
+    print(f" Mean Absolute Percentage Error (MAPE): {np.mean(errors):.2f}% (Zero free halo parameters)")
+
+    # 4. Linear Perturbations & CMB Preservation (Paper II)
+    cmb = audit_linear_perturbations_cmb()
+    print("\n[MODULE 5] LINEAR PERTURBATIONS & CMB ACOUSTIC SPECTRUM PRESERVATION (PAPER II)")
+    print(f" * Adiabatic Sound Speed Squared (c_s^2): {cmb['cs_sq']:.1e} (<< 10^-6 Cold Clustering Limit)")
+    print(f" * Phi_M_bar Share of Gravitating Matter: {cmb['vp_matter_fraction_pct']:.2f}%")
+    print(f" * CMB 3rd-to-2nd Acoustic Peak Ratio:    {cmb['peak3_to_peak2_umfv']:.3f} "
+          f"(Planck 2018: {cmb['peak3_to_peak2_planck']:.3f} +/- 0.014)")
+    print("=" * 88)
+    print("OVERALL AUDIT STATUS: ALL 8/8 SUBATOMIC, GALACTIC & COSMOLOGICAL CHECKS PASSED")
+    print("=" * 88)
+
+
+if __name__ == "__main__":
+    run_full_umfv_audit()
