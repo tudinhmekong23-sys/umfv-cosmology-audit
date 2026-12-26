@@ -3,12 +3,12 @@
 •	Accompanying Volume & Research Papers:
 o	Book: The Symphony of Energy Waves and the Quantum Vacuum (Chapters XII–XIV & Technical Appendix)
 o	Paper I: A Reproducible Computational Audit Framework Bridging Sub-Femtoscale QCD Vacuum Confinement and Dynamical Dark Energy Cosmology (v1.0.3, Zenodo DOI: https://doi.org/10.5281/zenodo.25371329)
-o	Paper II: Covariant Field Dynamics of Gravitational Vacuum Polarization in the Unified Multi-Field Vacuum Framework: Galactic Rotation Curves and Linear Perturbations (v2.0.1, Zenodo DOI: https://zenodo.org/records/25513181)
+o	Paper II: Covariant Field Dynamics of Gravitational Vacuum Polarization in the Unified Multi-Field Vacuum Framework: Galactic Rotation Curves and Linear Perturbations (v2.0.1, https://doi.org/10.5281/zenodo.25519509)
 •	Framework: Integrated Management Operating System (IMS–RAO OS) & Unified Multi-Field Vacuum (UMFV)
 •	Primary Executable Script: umfv_audit.py (v2.0.1)
 •	License: CC-BY-4.0 / MIT Open-Source Scientific License
 ## 1. Overview & Scientific Objectives
-This repository hosts the independent numerical audit suite, galactic dynamics solver, and reverse cosmological interpolation engine (umfv_audit.py, version v2.0.0) supporting two research papers (Paper I & Paper II) alongside Chapters XII–XIV of the book The Symphony of Energy Waves and the Quantum Vacuum.
+This repository hosts the independent numerical audit suite, galactic dynamics solver, and reverse cosmological interpolation engine (umfv_audit.py, version v2.0.1) supporting two research papers (Paper I & Paper II) alongside Chapters XII–XIV of the book The Symphony of Energy Waves and the Quantum Vacuum.
 Strictly adhering to the Correspondence Principle and remaining fully compatible with the gravitational free-fall bounds established by the CERN ALPHA-g experiment, the UMFV framework bridges sub-femtoscale Quantum Chromodynamics (r ≤ 10⁻¹⁵ m), galactic rotation curve dynamics (r ~ 10²⁰ m), and macroscale cosmology (r ~ 10²⁶ m) without introducing hypothetical dark matter particles or violating global conservation laws. Executing umfv_audit.py automatically audits and verifies 8 out of 8 empirical benchmarks spanning from sub-nuclear to cosmological scales.
 ## 2. Core Physical Equations (Paper I & Paper II)
 1. Sub-Femtoscale Proton Rest Mass (r ≤ 10⁻¹⁵ m | Paper I):
