@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 ================================================================================
-UNIFIED MULTI-FIELD VACUUM (UMFV) COMPUTATIONAL AUDIT ENGINE — VERSION 2.0.0
+UNIFIED MULTI-FIELD VACUUM (UMFV) COMPUTATIONAL AUDIT ENGINE — VERSION 2.0.1
 ================================================================================
 Author:      Tu Dinh, M.Sc. (Independent Researcher, Ho Chi Minh City, Vietnam)
 ORCID:       https://orcid.org/0009-0008-0980-567X
@@ -239,7 +239,7 @@ def audit_linear_perturbations_cmb():
 # ==============================================================================
 def run_full_umfv_audit():
     print("=" * 88)
-    print("UNIFIED MULTI-FIELD VACUUM (UMFV) — COMPLETE COMPUTATIONAL AUDIT (v2.0.0)")
+    print("UNIFIED MULTI-FIELD VACUUM (UMFV) — COMPLETE COMPUTATIONAL AUDIT (v2.0.1)")
     print("Author: Tu Dinh, M.Sc. | Concept DOI: 10.5281/zenodo.25319789")
     print("=" * 88)
 
