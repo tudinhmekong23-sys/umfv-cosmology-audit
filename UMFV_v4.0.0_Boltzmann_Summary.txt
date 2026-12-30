@@ -1,0 +1,15 @@
+﻿[1/4] Cloning official CLASS repository...
+[2/4] Compiling CLASS C binary...
+[3/4] Running Einstein-Boltzmann integration (UMFV vs. Planck 2018 LCDM)...
+[4/4] Generating 600 DPI publication figures and summary report...
+
+================================================================================
+UMFV LINEAR BOLTZMANN AUDIT SUMMARY (v4.0.0 — CLASS ENGINE)
+================================================================================
+ * Low-Multipole ISW Suppression (l < 30) : Min = -1.18% at l = 5
+ * Linear Matter Power Boost (k <= 0.5)   : Mean = +2.37% vs. Planck 2018 LCDM
+ * Output Figures (600 DPI)               : Paper4_UMFV_Boltzmann_Spectra_600DPI.png
+                                            Paper4_UMFV_Boltzmann_Residuals_600DPI.png
+================================================================================
+
+
