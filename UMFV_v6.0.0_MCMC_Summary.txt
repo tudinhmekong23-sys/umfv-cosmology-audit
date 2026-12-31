@@ -1,0 +1,10 @@
+====================================================================================
+UMFV FULL 175-GALAXY SPARC BAYESIAN MCMC AUDIT REPORT - v6.0.0 (PAPER VI)
+====================================================================================
+Total SPARC Galaxies Analyzed       : N = 175 (3391 radial points)
+Dark-Matter Halo Parameters Saved   : 350 fewer free parameters than NFW
+Median Reduced Chi^2 (All N=175)   : 1.790
+Median Reduced Chi^2 (Q=1, N=99)    : 1.751
+Median Posterior Disk Scaling       : 0.539 (relative to Max-Disk template)
+Bayesian Information Criterion (BIC): UMFV favored over NFW in 134/175 galaxies (76.6%)
+====================================================================================
